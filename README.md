@@ -1,30 +1,28 @@
-# Wonden Gyatso, portfolio
+# Wonden Gyatso | Portfolio
 
-A portfolio that starts as a terminal. Scrolling types git commands, and the cursor grows until it becomes the next page.
+[Live website](https://wonden-gyatso.vercel.app/) · [Resume](https://wonden-gyatso.vercel.app/resume.pdf)
 
-## Files
+My personal portfolio, featuring my software engineering experience, projects, and the technologies I work with as a computer science student at NYU.
 
-* `index.html`: the whole site. The styles, scripts and headshots are all inside it.
-* `resume.pdf`: the file every resume link opens. To update your resume, replace this file and keep the same name.
+The site opens with a terminal-style sequence that responds to scrolling. Featured projects include interactive demos of prediction analysis, a voice agent, Tibetan language lessons, and heat shield tile inspection.
 
-## See it on your computer
+## Stack
 
-Double click `index.html`. You need to be online for the fonts to load.
+- HTML, CSS, and vanilla JavaScript
+- Static hosting on Vercel
 
-## Put it on Vercel
+The site has no framework, package dependencies, or build step. The styles, scripts, and embedded images are contained in `index.html`.
 
-1. Install Node.js if you don't have it.
-2. Open a terminal in this folder and run `npx vercel`.
-3. Sign in, accept the defaults, and open the preview link it prints.
-4. When it looks right, run `npx vercel --prod`.
+## Run locally
 
-There is no build step and nothing to install.
+```sh
+git clone https://github.com/wondeng/portfolio.git
+cd portfolio
+python3 -m http.server 8000
+```
 
-## Where to edit
+Open [localhost:8000](http://localhost:8000). An internet connection is needed for externally hosted fonts.
 
-Open `index.html` and search for:
+## Deployment
 
-* `const kits`: the tech stack and where each tool was used
-* `const G=`: the list of all projects
-* `class="log"`: work history
-* `id="about"`: the intro, fun fact and hobbies
+The `main` branch is connected to Vercel. Changes pushed to `main` are automatically deployed to the live site. Replace `resume.pdf` to update the downloadable resume.
